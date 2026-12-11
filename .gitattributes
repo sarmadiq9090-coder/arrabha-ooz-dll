@@ -1,0 +1,2 @@
+# keep every byte as committed: the build checks the sha256 of each source file
+* -text

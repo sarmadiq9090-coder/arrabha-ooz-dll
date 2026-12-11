@@ -1,0 +1,6 @@
+LIBRARY oo2core_9_win64
+EXPORTS
+    OodleLZ_Decompress
+    OodleLZ_Compress
+    OodleLZ_GetCompressedBufferSizeNeeded
+    OodleCore_Plugins_SetPrintf
